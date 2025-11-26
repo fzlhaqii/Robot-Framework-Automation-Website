@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1.1 (Python 3.13.1 on win32)" generated="2025-01-10T15:23:50.272714" rpa="false" schemaversion="5">
+<suite id="s1" name="Tc Login" source="D:\WGS\Orange HRM\testcase\tc_login.robot">
+<test id="s1-t1" name="login with valid data" line="8">
+<kw name="user open orangehrm" owner="sd_login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:23:50.661355" level="INFO">Opening browser 'Chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser}[Chrome]</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-01-10T15:23:50.660958" elapsed="8.160507"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-01-10T15:23:58.821780" elapsed="0.037069"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-01-10T15:24:13.859645" level="INFO">Slept 15 seconds.</msg>
+<arg>15s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-01-10T15:23:58.859132" elapsed="15.000670"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:23:50.659838" elapsed="23.200131"/>
+</kw>
+<kw name="user input username" owner="sd_login">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:24:13.861324" level="INFO">Typing text 'admin' into text field '//input[@name="username"]'.</msg>
+<arg>${locator_username}</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-01-10T15:24:13.860818" elapsed="0.115295"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:13.860431" elapsed="0.115849"/>
+</kw>
+<kw name="user input password" owner="sd_login">
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:24:13.977702" level="INFO">Typing password into text field '//input[@name="password"]'.</msg>
+<msg time="2025-01-10T15:24:14.020642" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${locator_password}</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-01-10T15:24:13.977275" elapsed="0.126125"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:13.976770" elapsed="0.126775"/>
+</kw>
+<kw name="user click button login" owner="sd_login">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:24:14.104562" level="INFO">Clicking button '//button[@type="submit"]'.</msg>
+<arg>${login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-01-10T15:24:14.104302" elapsed="0.110154"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-01-10T15:24:24.215890" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-01-10T15:24:14.214973" elapsed="10.001070"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:14.103942" elapsed="10.112242"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:23:50.658721" elapsed="33.557846"/>
+</test>
+<test id="s1-t2" name="create feed" line="13">
+<kw name="user click button buzz" owner="create_post">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:24:24.218670" level="INFO">Clicking element '//span[text()="Buzz"]'.</msg>
+<arg>${buzz}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-01-10T15:24:24.218411" elapsed="0.543852"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:24.218052" elapsed="0.544369"/>
+</kw>
+<kw name="user input feed" owner="create_post">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-01-10T15:24:27.763718" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-01-10T15:24:24.763382" elapsed="3.000486"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:24:27.764448" level="INFO">Typing text 'p balap' into text field '//textarea[@placeholder="What's on your mind?"]'.</msg>
+<arg>${input_text}</arg>
+<arg>${mind}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-01-10T15:24:27.764112" elapsed="0.110404"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:24.762940" elapsed="3.111753"/>
+</kw>
+<kw name="user click button post" owner="create_post">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-01-10T15:24:27.875771" level="INFO">Clicking button '//button[@class='oxd-button oxd-button--medium oxd-button--main']'.</msg>
+<arg>${post}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-01-10T15:24:27.875506" elapsed="0.100031"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-01-10T15:24:57.976438" level="INFO">Slept 30 seconds.</msg>
+<arg>30s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-01-10T15:24:27.975802" elapsed="30.000790"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:27.875135" elapsed="30.101615"/>
+</kw>
+<status status="PASS" start="2025-01-10T15:24:24.217459" elapsed="33.759640"/>
+</test>
+<status status="PASS" start="2025-01-10T15:23:50.275193" elapsed="67.703060"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="2" fail="0" skip="0" id="s1" name="Tc Login">Tc Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
